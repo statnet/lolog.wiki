@@ -3,9 +3,9 @@
 For statnet collaborators, use the private ``statnet/lolog-private`` repository, not the public ``statnet/lolog`` repository
 
 ```
-git clone https://github.com/statnet/lolog-private.git
+git clone https://github.com/statnet/lolog-private.git lolog
 ```
-We will keep master in ``lolog-private`` synched with master in ``lolog``, so don't make pull requests to master that you are not ready to have made public.
+We will keep master in ``statnet/lolog-private`` synched with master in ``statnet/lolog``, so don't make pull requests to master that you are not ready to have made public.
 
 ##  Creating your own branch
 
@@ -84,7 +84,7 @@ Now you are ready to merge into master, but **don't do it**. Instead, go to your
 
 Don't worry, you can't break anything by making a pull request. No changes to master will be made until the change has been reviewed.
 
-### Non-statnet contributers
+## Non-statnet contributors
 
 External collaborators should fork the ``statnet/lolog`` repository though the github UI. And do development on their forked repository. When your changes are ready, file a pull request to ``statnet/lolog``.
 
@@ -94,7 +94,19 @@ git remote add upstream https://github.com/statnet/lolog.git
 git fetch upstream
 git pull upstream master
 ```
+## A note for lolog admins
+After a pull request is merged, the change should be propagated to the public repo. You'll want to have the public repo as a remote:
 
+```
+git clone https://github.com/statnet/lolog-private.git lolog
+cd lolog
+git remote add public https://github.com/statnet/lolog.git
+```
+
+Then whenever changes are to be pushed to the public repo, run:
+```
+git push public master
+```
 
 
 
