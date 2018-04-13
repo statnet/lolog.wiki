@@ -88,7 +88,7 @@ Don't worry, you can't break anything by making a pull request. No changes to ma
 
 External collaborators should fork the ``statnet/lolog`` repository though the github UI. And do development on their forked repository. When your changes are ready, file a pull request to ``statnet/lolog``.
 
-Before you file a pull request, make sure your repo is up to date with the ``statnet/lolog`` repo.
+Before you file a pull request, make sure your repo is up to date with the ``statnet/lolog`` repo and follow all the steps in the **Incorporating changes into master** section.
 ```
 git remote add upstream https://github.com/statnet/lolog.git
 git fetch upstream
